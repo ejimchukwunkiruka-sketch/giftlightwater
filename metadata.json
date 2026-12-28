@@ -1,0 +1,6 @@
+{
+  "name": "Gift & Light Water Factory",
+  "description": "Wide panoramic compound view, department-by-department photography, supply bus dispatch loads, and wholesale price board for Gift & Light Water Factory in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
